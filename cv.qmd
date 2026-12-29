@@ -141,7 +141,7 @@ tibble::tribble(
     "2023", "Grand Prize in the 12th National University Student GIS Application Skills Competition", 
     "2023", "First Prize in the Second National University Student Ecological Environment Management Research Innovation Competition", 
     "2023", "Second Prize of the 5th 'Guodi Cup' National College Student Natural Resource Science and Technology Competition", 
-    "2021", "Outstanding Individual in Military Training Publicity for College Students, Shaanxi Normal University", 
+    "2021", "Outstanding Individual in Military Training Publicity, Shaanxi Normal University", 
 ) |>
     baretable()
 ```
