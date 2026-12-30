@@ -108,7 +108,7 @@ cat("\\end{refsection}")
 
 \vspace{0.1cm}
 
-*Note: Publications under "Lyu, W." and "Lv, W." both refer to Wenbo Lyu.*
+*Note: Publications under "Lyu, W." and "Lv, W." both refer to Wenbo Lyu. For a complete list of my publications, please refer to my ResearchGate or Google Scholar profile.*
 
 # Unpublished working papers
 
